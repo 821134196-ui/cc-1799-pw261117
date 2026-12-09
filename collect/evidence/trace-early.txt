@@ -1,0 +1,32 @@
+EV 0 4239 root pid=278 ppid=276 mode=early
+EV 1 5247 fork parent=278 child=279
+EV 2 5731 attach pid=279 ppid=278 rip=0x7affc9ceb353
+EV 3 6222 emit pid=278 station=1 phase=0 local_id=1 epoch=0 action=READ sample=714
+EV 4 6554 wire pid=279 fd=3 dir=read slot=0
+EV 5 6884 slot pid=278 station=1 phase=0 local_id=1 epoch=0 action=READ sample=714
+EV 6 7263 wire pid=278 fd=4 dir=write value=714
+EV 7 7720 wire pid=278 fd=5 dir=read slot=520
+EV 8 8148 readgot pid=279 of_seq=4 fd=3 value=714
+EV 9 8830 emit pid=279 station=2 phase=0 local_id=1 epoch=0 action=READ sample=520
+EV 10 9210 slot pid=279 station=2 phase=0 local_id=1 epoch=0 action=READ sample=520
+EV 11 9547 emit pid=279 station=2 phase=1 local_id=1 epoch=0 action=CONFIRM sample=714
+EV 12 9870 slot pid=279 station=2 phase=1 local_id=1 epoch=0 action=CONFIRM sample=714
+EV 13 10130 wire pid=279 fd=6 dir=write value=520
+EV 14 10426 readgot pid=278 of_seq=7 fd=5 value=520
+EV 15 10649 emit pid=278 station=1 phase=1 local_id=1 epoch=0 action=CONFIRM sample=520
+EV 16 10881 wire pid=279 fd=3 dir=read slot=0
+EV 17 11100 slot pid=278 station=1 phase=1 local_id=1 epoch=0 action=CONFIRM sample=520
+EV 18 11352 emit pid=278 station=2 phase=2 local_id=1 epoch=1 action=SWITCH sample=714
+EV 19 11658 slot pid=278 station=2 phase=2 local_id=1 epoch=1 action=SWITCH sample=714
+EV 20 11905 emit pid=278 station=2 phase=3 local_id=1 epoch=1 action=CONFIRM sample=520
+EV 21 12175 slot pid=278 station=2 phase=3 local_id=1 epoch=1 action=CONFIRM sample=520
+EV 22 12419 emit pid=278 station=1 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 23 12741 slot pid=278 station=1 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 24 13190 wire pid=278 fd=4 dir=write value=0
+EV 25 13633 exit_event pid=279 code=1792
+EV 26 13886 readgot pid=279 of_seq=16 fd=3 value=0
+EV 27 14292 reaped pid=279 exit=7 signal=None role=forked
+EV 28 14651 wait pid=278 returned=279 status=0x700 exited=True exit_code=7 sig=0
+EV 29 15098 exit_event pid=278 code=0
+EV 30 15838 reaped pid=278 exit=0 signal=None role=root
+STDOUT 'trial ended\n'

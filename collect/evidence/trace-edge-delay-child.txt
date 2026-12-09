@@ -1,0 +1,40 @@
+EV 0 3888 root pid=283 ppid=281 mode=edge
+EV 1 4724 fork parent=283 child=284
+EV 2 5202 attach pid=284 ppid=283 rip=0x7cfdb4e6f353
+EV 3 5611 emit pid=283 station=1 phase=0 local_id=1 epoch=0 action=READ sample=700
+EV 4 6058 wire pid=284 fd=3 dir=read slot=0
+EV 5 6299 slot pid=283 station=1 phase=0 local_id=1 epoch=0 action=READ sample=700
+EV 6 6580 wire pid=283 fd=4 dir=write value=700
+EV 7 6906 wire pid=283 fd=5 dir=read slot=290
+EV 8 7151 readgot pid=284 of_seq=4 fd=3 value=700
+EV 9 8426 emit pid=284 station=2 phase=0 local_id=1 epoch=0 action=READ sample=290
+EV 10 8764 slot pid=284 station=2 phase=0 local_id=1 epoch=0 action=READ sample=290
+EV 11 9029 emit pid=284 station=2 phase=1 local_id=1 epoch=0 action=CONFIRM sample=700
+EV 12 9322 slot pid=284 station=2 phase=1 local_id=1 epoch=0 action=CONFIRM sample=700
+EV 13 9648 wire pid=284 fd=6 dir=write value=290
+EV 14 9924 readgot pid=283 of_seq=7 fd=5 value=290
+EV 15 10130 emit pid=283 station=1 phase=1 local_id=1 epoch=0 action=CONFIRM sample=290
+EV 16 10394 emit pid=284 station=1 phase=2 local_id=1 epoch=1 action=SWITCH sample=290
+EV 17 10636 hold pid=284 reason=delay-switch
+EV 18 10890 slot pid=283 station=1 phase=1 local_id=1 epoch=0 action=CONFIRM sample=290
+EV 19 11140 emit pid=283 station=2 phase=2 local_id=1 epoch=1 action=SWITCH sample=700
+EV 20 11411 release pid=284 after_pid=283
+EV 21 11689 slot pid=284 station=1 phase=2 local_id=1 epoch=1 action=SWITCH sample=290
+EV 22 11917 slot pid=283 station=2 phase=2 local_id=1 epoch=1 action=SWITCH sample=700
+EV 23 12126 emit pid=284 station=1 phase=3 local_id=1 epoch=1 action=CONFIRM sample=700
+EV 24 12357 emit pid=283 station=2 phase=3 local_id=1 epoch=1 action=CONFIRM sample=290
+EV 25 12588 slot pid=284 station=1 phase=3 local_id=1 epoch=1 action=CONFIRM sample=700
+EV 26 12791 slot pid=283 station=2 phase=3 local_id=1 epoch=1 action=CONFIRM sample=290
+EV 27 12995 emit pid=284 station=2 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 28 13208 emit pid=283 station=1 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 29 13418 slot pid=284 station=2 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 30 13629 slot pid=283 station=1 phase=5 local_id=0 epoch=1 action=END sample=0
+EV 31 13822 wire pid=284 fd=3 dir=read slot=0
+EV 32 14018 wire pid=283 fd=4 dir=write value=0
+EV 33 14265 exit_event pid=284 code=0
+EV 34 14445 readgot pid=284 of_seq=31 fd=3 value=0
+EV 35 14818 reaped pid=284 exit=0 signal=None role=forked
+EV 36 15088 wait pid=283 returned=284 status=0x0 exited=True exit_code=0 sig=0
+EV 37 15399 exit_event pid=283 code=0
+EV 38 16087 reaped pid=283 exit=0 signal=None role=root
+STDOUT 'trial ended\n'
